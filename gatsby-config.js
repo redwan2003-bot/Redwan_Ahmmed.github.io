@@ -4,7 +4,7 @@ module.exports = {
   siteMetadata: {
     title: 'Redwan Ahmmed',
     description:
-      'Redwan Ahmmed is a software engineer focused on building human‑centered, reliable apps across web and cloud.',
+      'Redwan Ahmmed is an Electrical and Electronics specialist focused on robotics, motor control, sensor integration, and IoT power management. Pursuing a BSc in Computer Science and Engineering at United International University, with practical expertise in microcontrollers (ESP32, Arduino), circuit design, and PCB layout, delivering advanced robotics solutions such as line-following and autonomous soccer robots.',
     siteUrl: 'https://redwan2003-bot.github.io', // No trailing slash allowed!
     image: '/og.png', // Path to your image you placed in the 'static' folder
     twitterUsername: '@red95417',
