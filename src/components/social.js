@@ -33,21 +33,18 @@ const StyledSocialList = styled.ul`
       align-items: center;
       justify-content: center;
       transition: all 0.3s ease;
-      border-radius: 0;
 
       &:hover,
       &:focus {
         transform: translateY(-3px);
-        width: 40px;
-        height: 40px;
+        width: 26px;
+        height: 26px;
         background: var(--navy);
         border: 1px solid var(--light-slate);
-        border-radius: 4px;
         padding: 0;
 
         svg {
           background: white;
-          border-radius: 50%;
           width: 24px;
           height: 24px;
           color: var(--navy);

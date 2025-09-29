@@ -291,8 +291,8 @@ const Hero = () => {
 
       &:hover,
       &:focus {
-        width: 32px;
-        height: 32px;
+        width: 34px;
+        height: 34px;
         background: var(--navy);
 
         svg {
