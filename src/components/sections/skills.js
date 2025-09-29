@@ -52,18 +52,29 @@ const StyledText = styled.div`
     align-items: center;
     display: flex;
     flex-direction: column;
-    height: 58px;
+    height: 80px;
     justify-content: center;
     margin-bottom: 1.5rem;
     margin-right: 0;
     position: relative;
-    width: 58px;
+    width: 80px;
     z-index: 0;
-    max-height: 58px;
-    max-width: 58px;
+    max-height: 80px;
+    max-width: 80px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+
+    &:hover {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+      background: rgba(255, 255, 255, 0.1);
+    }
   }
 
-  /* Force all icon graphics to fill the 40x40 container */
+  /* Force all icon graphics to fill the container */
   .skill-icon svg,
   .skill-icon img {
     width: 100%;

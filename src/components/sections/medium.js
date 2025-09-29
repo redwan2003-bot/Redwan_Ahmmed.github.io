@@ -7,9 +7,19 @@ import { IconBookmark } from '@components/icons';
 import { usePrefersReducedMotion } from '@hooks';
 
 const StyledMediumSection = styled.section`
+  width: 100%;
+  background: rgba(23, 23, 23, 0.5);
+  backdrop-filter: blur(10px) saturate(120%);
+  -webkit-backdrop-filter: blur(10px) saturate(120%);
+
   & > header {
     margin-bottom: 50px;
     text-align: center;
+  }
+
+  .inner {
+    max-width: 800px;
+    margin: 0 auto;
   }
 
   .no-decoration {

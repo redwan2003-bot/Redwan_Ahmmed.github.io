@@ -8,9 +8,14 @@ import { GatsbyImage } from 'gatsby-plugin-image';
 import { useStaticQuery, graphql } from 'gatsby';
 
 const StyledAboutSection = styled.section`
-  max-width: 900px;
+  width: 100%;
+  background: rgba(23, 23, 23, 0.5);
+  backdrop-filter: blur(10px) saturate(120%);
+  -webkit-backdrop-filter: blur(10px) saturate(120%);
 
   .inner {
+    max-width: 900px;
+    margin: 0 auto;
     display: grid;
     grid-template-columns: 3fr 2fr;
     grid-gap: 50px;

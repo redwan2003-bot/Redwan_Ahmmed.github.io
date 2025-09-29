@@ -78,6 +78,8 @@ import {
   IconAdobeIllustrator,
   IconAdobePhotoshop,
   IconNotion,
+  IconEmail,
+  IconPhone,
 } from '@components/icons';
 
 const Icon = ({ name }) => {
@@ -240,6 +242,10 @@ const Icon = ({ name }) => {
       return <IconAdobePhotoshop />;
     case 'Notion':
       return <IconNotion />;
+    case 'Email':
+      return <IconEmail />;
+    case 'Call':
+      return <IconPhone />;
 
     default:
       return <IconFolder />;

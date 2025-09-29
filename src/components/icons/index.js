@@ -76,3 +76,6 @@ export { default as IconEasyEDA } from './easyeda';
 export { default as IconAdobeIllustrator } from './adobeillustrator';
 export { default as IconAdobePhotoshop } from './adobephotoshop';
 export { default as IconNotion } from './notion';
+export { default as IconEmail } from './email';
+export { default as IconPhone } from './phone';
+export { default as ArrowUp } from './arrowUp';

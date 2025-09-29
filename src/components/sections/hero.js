@@ -5,6 +5,8 @@ import { navDelay, loaderDelay } from '@utils';
 import { usePrefersReducedMotion } from '@hooks';
 import { GatsbyImage } from 'gatsby-plugin-image';
 import { useStaticQuery, graphql } from 'gatsby';
+import { socialMedia } from '@config';
+import { Icon } from '@components/icons';
 
 const StyledHeroSection = styled.section`
   ${({ theme }) => theme.mixins.flexCenter};
@@ -269,6 +271,59 @@ const Hero = () => {
   const roleLine = 'Robotics & IoT | Backend Developer';
   const tagline = 'Building through hands-on R&D, research, and community';
 
+  const StyledHeroButtons = styled.div`
+    display: flex;
+    gap: 12px;
+    margin-top: 30px;
+    justify-content: center;
+
+    a {
+      width: 40px;
+      height: 40px;
+      background: var(--navy);
+      border: 1px solid var(--light-slate);
+      border-radius: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.3s ease;
+      cursor: pointer;
+
+      &:hover,
+      &:focus {
+        width: 32px;
+        height: 32px;
+        background: var(--navy);
+
+        svg {
+          background: white;
+          width: 32px;
+          height: 32px;
+          color: var(--navy);
+        }
+      }
+
+      svg {
+        width: 24px;
+        height: 24px;
+        color: var(--light-slate);
+        transition: all 0.3s ease;
+      }
+    }
+  `;
+
+  const heroSocials = socialMedia.filter(({ name }) => ['GitHub', 'Linkedin', 'Twitter'].includes(name));
+
+  const heroButtons = (
+    <StyledHeroButtons>
+      {heroSocials.map(({ url, name }, i) => (
+        <a key={i} href={url} aria-label={name} target="_blank" rel="noreferrer">
+          <Icon name={name} />
+        </a>
+      ))}
+    </StyledHeroButtons>
+  );
+
   const avatar = (
     <div className="avatar" aria-label="Profile picture">
       <div className="halo" />
@@ -307,7 +362,7 @@ const Hero = () => {
   const role = <p className="role">{roleLine}</p>;
   const tag = <p className="tagline">{tagline}</p>;
 
-  const items = [avatar, headingName, divider, role, tag];
+  const items = [avatar, headingName, divider, role, tag, heroButtons];
 
   return (
     <StyledHeroSection id="hero">

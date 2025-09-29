@@ -1,12 +1,12 @@
 import React, { useEffect, useRef } from 'react';
 import styled from 'styled-components';
-import { srConfig, email, socialMedia } from '@config';
+import { srConfig, email } from '@config';
 import sr from '@utils/sr';
 import { usePrefersReducedMotion } from '@hooks';
 
 const StyledContactSection = styled.section`
   max-width: 100%;
-  margin: 0 auto;
+  margin: 30px auto 0;
   text-align: center;
   display: flex;
   flex-direction: column;
@@ -111,24 +111,11 @@ const Contact = () => {
 
       <div className="button-group">
         <a className="button" href={`mailto:${email}`}>
-          SEND EMAIL
+          EMAIL
         </a>
-        <a className="button" href="https://wa.me/8801754550297" target="_blank" rel="noopener noreferrer">
+        <a className="button" href="tel:+8801754550297">
           CALL
         </a>
-        {socialMedia
-          .filter(({ name }) => name === 'Linkedin' || name === 'GitHub')
-          .map(({ name, url }) => (
-            <a
-              key={name}
-              className="button"
-              href={url}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              {name}
-            </a>
-          ))}
       </div>
 
       <div className="footer">

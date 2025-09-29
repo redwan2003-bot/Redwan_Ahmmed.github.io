@@ -9,9 +9,14 @@ import { usePrefersReducedMotion } from '@hooks';
 import { Icon } from '@components/icons';
 
 const StyledJobsSection = styled.section`
-  max-width: 800px;
+  width: 100%;
+  background: rgba(23, 23, 23, 0.5);
+  backdrop-filter: blur(10px) saturate(120%);
+  -webkit-backdrop-filter: blur(10px) saturate(120%);
 
   .inner {
+    max-width: 800px;
+    margin: 0 auto;
     display: flex;
 
     @media (max-width: 600px) {
