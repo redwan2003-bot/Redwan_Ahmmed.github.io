@@ -8,6 +8,12 @@ const StyledContent = styled.div`
   display: flex;
   flex-direction: column;
   min-height: 100vh;
+
+  @media (max-width: 768px) {
+    width: 100vw;
+    height: 100vh;
+    overflow-x: hidden;
+  }
 `;
 
 const Layout = ({ children, location }) => {
